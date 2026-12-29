@@ -1,0 +1,49 @@
+name: beacon-check
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      simulate_age_min:
+        description: 'Test: pretend the last heartbeat is this many minutes old'
+        required: false
+        default: ''
+
+concurrency:
+  group: beacon
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: hb
+          fetch-depth: 1
+
+      - name: Restore alert state
+        uses: actions/cache/restore@v4
+        with:
+          path: alert_state.json
+          key: alert-state-${{ github.run_id }}
+          restore-keys: |
+            alert-state-
+
+      - name: Evaluate heartbeat
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SIMULATE_AGE_MIN: ${{ inputs.simulate_age_min }}
+          STALE_SECONDS: '900'
+          TEST_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.simulate_age_min != '' }}
+        run: python3 check.py
+
+      - name: Save alert state
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: alert_state.json
+          key: alert-state-${{ github.run_id }}
