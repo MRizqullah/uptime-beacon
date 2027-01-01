@@ -1,14 +1,14 @@
 {
  "active": false,
- "ended_ts": null,
- "event": "sync",
+ "ended_ts": 1798801631.7954113,
+ "event": "test",
  "expected_end_ts": 0.0,
  "hard_end_ts": 0.0,
- "id": null,
+ "id": "path-unit-test",
  "schema": 1,
  "scope": [],
  "starts_ts": 0.0,
  "status": "ended",
- "summary": "",
- "updated_ts": 1798801595.7127824
+ "summary": "path-unit pipeline test",
+ "updated_ts": 1798801631.795411
 }
