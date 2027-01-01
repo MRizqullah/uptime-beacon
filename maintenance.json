@@ -1,14 +1,17 @@
 {
- "active": false,
+ "active": true,
  "ended_ts": null,
- "event": "sync",
- "expected_end_ts": 0.0,
- "hard_end_ts": 0.0,
- "id": null,
+ "event": "begin",
+ "expected_end_ts": 1798836363.194275,
+ "hard_end_ts": 1798837263.194275,
+ "id": "mw-20270102-043603-7875",
  "schema": 1,
- "scope": [],
- "starts_ts": 0.0,
- "status": "ended",
- "summary": "",
- "updated_ts": 1798801854.6766484
+ "scope": [
+  "dockerd"
+ ],
+ "starts_ts": 1798835763.194275,
+ "status": "active",
+ "summary": "Repair desktop tsdproxy edge (recreate desktop-94ge7fp-tailremote/-hermes nodes); desktop tailnet proxies already down",
+ "updated_at": "2027-01-02T04:36:03+08:00",
+ "updated_ts": 1798835763.194275
 }
