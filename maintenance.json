@@ -1,7 +1,7 @@
 {
- "active": true,
- "ended_ts": null,
- "event": "begin",
+ "active": false,
+ "ended_ts": 1798839690.9627628,
+ "event": "end",
  "expected_end_ts": 1798840098.039556,
  "hard_end_ts": 1798840998.039556,
  "id": "mw-20270102-054018-14fb",
@@ -10,8 +10,8 @@
   "dockerd"
  ],
  "starts_ts": 1798839618.039556,
- "status": "active",
+ "status": "ended",
  "summary": "Restore desktop-94ge7fp-hermes tsnet node",
- "updated_at": "2027-01-02T05:40:18+08:00",
- "updated_ts": 1798839618.039556
+ "updated_at": "2027-01-02T05:41:30+08:00",
+ "updated_ts": 1798839690.9627628
 }
