@@ -1,7 +1,7 @@
 {
- "active": true,
- "ended_ts": null,
- "event": "begin",
+ "active": false,
+ "ended_ts": 1798836687.4436808,
+ "event": "end",
  "expected_end_ts": 1798836501.4201548,
  "hard_end_ts": 1798837401.4201548,
  "id": "mw-20270102-044321-5dc2",
@@ -10,8 +10,8 @@
   "dockerd"
  ],
  "starts_ts": 1798836201.4201548,
- "status": "active",
+ "status": "ended",
  "summary": "Test peer_edge_watch self-heal: stop desktop tsdproxy briefly, confirm auto-repair",
- "updated_at": "2027-01-02T04:43:21+08:00",
- "updated_ts": 1798836201.4201548
+ "updated_at": "2027-01-02T04:51:27+08:00",
+ "updated_ts": 1798836687.4436808
 }
