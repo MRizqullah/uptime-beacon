@@ -1,6 +1,6 @@
 {
- "active": true,
- "ended_ts": null,
+ "active": false,
+ "ended_ts": 1798801851.5700333,
  "event": "test",
  "expected_end_ts": 1798802014.4686036,
  "hard_end_ts": 1798802074.4686036,
@@ -10,7 +10,7 @@
   "gateway"
  ],
  "starts_ts": 1798801834.4686036,
- "status": "active",
- "summary": "SUPPRESSION E2E TEST (synthetic, 4 min)",
- "updated_ts": 1798801834.4686036
+ "status": "ended",
+ "summary": "SUPPRESSION E2E TEST (synthetic, 4 min) \u2014 ended",
+ "updated_ts": 1798801851.570033
 }
