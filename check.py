@@ -28,6 +28,24 @@ def tg_send(token: str, chat: str, text: str) -> bool:
         return False
 
 
+MAINT_URL = "https://raw.githubusercontent.com/MRizqullah/uptime-beacon/main/maintenance.json"
+
+
+def maintenance_suppressing(now: int) -> bool:
+    """True while an announced maintenance window is open (beacon on main).
+
+    The beacon is written off the laptop so it stays readable while the laptop is
+    down inside the window (that is what the window is for).  Honoured only while
+    `active` is true AND now < hard_end_ts, so a beacon nobody cleared expires."""
+    try:
+        req = urllib.request.Request(MAINT_URL, headers={"User-Agent": "uptime-beacon-check"})
+        doc = json.loads(urllib.request.urlopen(req, timeout=10).read().decode())
+        hard = float(doc.get("hard_end_ts") or 0)
+        return bool(doc.get("active")) and hard > now
+    except Exception:  # noqa: BLE001 - no beacon readable = no suppression
+        return False
+
+
 def main() -> int:
     stale_s = int(os.environ.get("STALE_SECONDS", "900"))
     token = os.environ.get("TG_TOKEN", "")
@@ -56,8 +74,11 @@ def main() -> int:
 
     down = age > stale_s
     sent = ""
+    suppressed = down and maintenance_suppressing(now)
     try:
-        if down and (not state["down"] or now - state["last_alert"] > 3600):
+        if suppressed:
+            print("suppressed: maintenance window active — no alert")
+        elif down and (not state["down"] or now - state["last_alert"] > 3600):
             mins = age // 60
             last = (
                 datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime(
