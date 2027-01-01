@@ -1,7 +1,7 @@
 {
- "active": true,
- "ended_ts": null,
- "event": "begin",
+ "active": false,
+ "ended_ts": 1798845614.404078,
+ "event": "end",
  "expected_end_ts": 1798845832.0547433,
  "hard_end_ts": 1798846732.0547433,
  "id": "mw-20270102-071752-70e7",
@@ -10,8 +10,8 @@
   "gateway"
  ],
  "starts_ts": 1798845472.0547433,
- "status": "active",
+ "status": "ended",
  "summary": "restart to load reinstalled plugins (hermes-genui, langfuse, hermes-mobile-app-connector) after outage",
- "updated_at": "2027-01-02T07:17:52+08:00",
- "updated_ts": 1798845472.0547433
+ "updated_at": "2027-01-02T07:20:14+08:00",
+ "updated_ts": 1798845614.404078
 }
