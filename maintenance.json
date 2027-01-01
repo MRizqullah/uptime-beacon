@@ -1,16 +1,14 @@
 {
  "active": false,
- "ended_ts": 1798801722.1290517,
- "event": "test",
- "expected_end_ts": 1798801823.101984,
- "hard_end_ts": 1798801883.101984,
- "id": "suppression-e2e-test",
+ "ended_ts": null,
+ "event": "sync",
+ "expected_end_ts": 0.0,
+ "hard_end_ts": 0.0,
+ "id": null,
  "schema": 1,
- "scope": [
-  "gateway"
- ],
- "starts_ts": 1798801703.101984,
+ "scope": [],
+ "starts_ts": 0.0,
  "status": "ended",
- "summary": "SUPPRESSION E2E TEST (synthetic, 3 min) \u2014 ended",
- "updated_ts": 1798801722.1290514
+ "summary": "",
+ "updated_ts": 1798801726.220006
 }
