@@ -1,7 +1,7 @@
 {
- "active": true,
- "ended_ts": null,
- "event": "begin",
+ "active": false,
+ "ended_ts": 1798840130.9334178,
+ "event": "end",
  "expected_end_ts": 1798840167.8578866,
  "hard_end_ts": 1798841067.8578866,
  "id": "mw-20270102-054327-125a",
@@ -10,8 +10,8 @@
   "dockerd"
  ],
  "starts_ts": 1798839807.8578866,
- "status": "active",
+ "status": "ended",
  "summary": "Desktop hermes node re-register with fresh key",
- "updated_at": "2027-01-02T05:43:27+08:00",
- "updated_ts": 1798839807.8578866
+ "updated_at": "2027-01-02T05:48:50+08:00",
+ "updated_ts": 1798840130.9334178
 }
