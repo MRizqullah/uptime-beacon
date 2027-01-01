@@ -1,14 +1,14 @@
 {
  "active": false,
- "ended_ts": 1798801600,
- "event": "test",
+ "ended_ts": null,
+ "event": "sync",
  "expected_end_ts": 0.0,
  "hard_end_ts": 0.0,
- "id": "beacon-pipeline-test",
+ "id": null,
  "schema": 1,
  "scope": [],
  "starts_ts": 0.0,
  "status": "ended",
- "summary": "path-unit pipeline test",
- "updated_ts": 1798801600
+ "summary": "",
+ "updated_ts": 1798801567.1060941
 }
