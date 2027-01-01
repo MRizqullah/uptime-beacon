@@ -1,17 +1,17 @@
 {
- "active": false,
- "ended_ts": 1798839690.9627628,
- "event": "end",
- "expected_end_ts": 1798840098.039556,
- "hard_end_ts": 1798840998.039556,
- "id": "mw-20270102-054018-14fb",
+ "active": true,
+ "ended_ts": null,
+ "event": "begin",
+ "expected_end_ts": 1798840167.8578866,
+ "hard_end_ts": 1798841067.8578866,
+ "id": "mw-20270102-054327-125a",
  "schema": 1,
  "scope": [
   "dockerd"
  ],
- "starts_ts": 1798839618.039556,
- "status": "ended",
- "summary": "Restore desktop-94ge7fp-hermes tsnet node",
- "updated_at": "2027-01-02T05:41:30+08:00",
- "updated_ts": 1798839690.9627628
+ "starts_ts": 1798839807.8578866,
+ "status": "active",
+ "summary": "Desktop hermes node re-register with fresh key",
+ "updated_at": "2027-01-02T05:43:27+08:00",
+ "updated_ts": 1798839807.8578866
 }
